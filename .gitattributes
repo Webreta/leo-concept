@@ -1,0 +1,3 @@
+# Linux container'ında çalışan dosyalar Windows'ta da LF kalmalı
+*.sh text eol=lf
+Dockerfile text eol=lf

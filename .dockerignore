@@ -1,0 +1,16 @@
+.git
+.claude
+node_modules
+.next
+out
+build
+src/generated
+.env
+.env.*
+*.tsbuildinfo
+npm-debug.log*
+medya
+ssler
+örnek ürün
+leo-kataloglar.html
+*.md

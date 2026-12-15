@@ -1,6 +1,7 @@
 import { prisma } from "@/lib/prisma";
 import { saveSettings } from "../actions";
 import ImageInput from "@/components/admin/ImageInput";
+import PasswordForm from "@/components/admin/PasswordForm";
 import { PageTitle, Field, inputCls, SubmitButton } from "@/components/admin/ui";
 
 export default async function AdminAyarlarPage() {
@@ -69,6 +70,8 @@ export default async function AdminAyarlarPage() {
 
         <SubmitButton>Kaydet</SubmitButton>
       </form>
+
+      <PasswordForm />
     </div>
   );
 }
